@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-obsidian: #070709;
+    --bg-surface: #101116;
+    --bg-card: #13141b;
+    --gold-light: #f6e2b3;
+    --gold-mid: #d4af37;
+    --gold-deep: #9e7521;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #f8e7bc 0%, #d8b25c 45%, #b28329 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #f3d796 0%, #d4a644 55%, #b58324 100%);
+  color: #0b0b0e;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.2s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px -8px rgba(212, 175, 55, 0.45);
+  filter: brightness(1.06);
+}
+
+.gold-outline-btn {
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(17, 18, 24, 0.65);
+  color: #f6e2b3;
+  transition: all 0.2s ease;
+}
+
+.gold-outline-btn:hover {
+  border-color: #e6c27a;
+  background: rgba(212, 175, 55, 0.14);
+}
+
+.luxury-card {
+  background: linear-gradient(180deg, rgba(22, 24, 32, 0.92) 0%, rgba(12, 13, 18, 0.96) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.85);
+}
+
+.luxury-card-hover {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.luxury-card-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(230, 194, 122, 0.55);
+  box-shadow: 0 24px 60px -20px rgba(212, 175, 55, 0.16);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.45) 50%, transparent 100%);
+}
+
+@keyframes kenBurns {
+  0% { transform: scale(1) translate(0, 0); }
+  50% { transform: scale(1.08) translate(-1.5%, -1%); }
+  100% { transform: scale(1) translate(0, 0); }
+}
+
+.animate-ken-burns {
+  animation: kenBurns 18s ease-in-out infinite;
+}
